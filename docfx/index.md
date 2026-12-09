@@ -1,7 +1,3 @@
----
-_layout: landing
----
-
 # Overview
 
 CSharpIsNull provides Roslyn analyzers and code fixes that replace overloaded equality checks against `null` with C# pattern syntax.
