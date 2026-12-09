@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
+  <PropertyGroup>
+    <Features Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)','net11.0'))">$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+
   <!-- Shipping analyzer projects use an independently maintained compiler-host compatibility baseline after central package versions are available. -->
   <Import Project="$(MSBuildThisFileDirectory)Directory.Packages.Analyzers.props" Condition="'$(IsAnalyzerProject)' == 'true'" />
 
